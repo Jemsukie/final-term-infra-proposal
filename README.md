@@ -19,6 +19,19 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages
+
+Workflow: [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)
+
+On push to `next`, `main`, or `master` (or manual **Actions → Deploy GitHub Pages → Run workflow**), CI builds with `base` = `/<repo>/` and deploys to GitHub Pages.
+
+**One-time repo setup**
+
+1. Repo **Settings → Pages → Build and deployment → Source**: **GitHub Actions**
+2. Push this workflow (or run it once via **workflow_dispatch**)
+3. Site URL: `https://<owner>.github.io/<repo>/`  
+   For this remote: `https://jemsukie.github.io/final-term-infra-proposal/`
+
 ## Layout
 
 | Path | Purpose |
